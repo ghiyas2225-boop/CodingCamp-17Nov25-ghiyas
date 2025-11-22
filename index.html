@@ -1,0 +1,76 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlueCorp - Company Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-wrap">
+      <h1 class="logo">BlueCorp</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <h2>Welcome to BlueCorp</h2>
+      <p>Innovating the future with reliable digital solutions.</p>
+      <label>Enter your name:</label>
+      <div class="row">
+        <input id="your-name" placeholder="Your name">
+        <button id="say-hi">Say Hi</button>
+      </div>
+      <p id="greeting" hidden class="greet"></p>
+    </div>
+    <div class="hero-banner">Banner</div>
+  </section>
+
+  <section id="about" class="container about">
+    <h2>About Us</h2>
+    <p>BlueCorp is a technology-driven company providing high‑quality digital solutions for businesses worldwide.</p>
+  </section>
+
+  <section id="services" class="container services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Development</h3><p>Custom software & web platforms.</p></div>
+      <div class="card"><h3>Consulting</h3><p>Technical guidance & strategy.</p></div>
+      <div class="card"><h3>Support</h3><p>Reliable IT maintenance.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="container contact">
+    <h2>Message Us</h2>
+    <form id="contact-form">
+      <label>Name</label>
+      <input name="name" required>
+
+      <label>Email</label>
+      <input name="email" type="email" required>
+
+      <label>Phone</label>
+      <input name="phone" type="tel">
+
+      <label>Message</label>
+      <textarea name="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </section>
+
+  <footer class="footer container"><p>© BlueCorp</p></footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

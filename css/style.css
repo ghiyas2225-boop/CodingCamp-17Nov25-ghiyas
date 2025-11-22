@@ -1,0 +1,27 @@
+
+:root{
+  --blue:#0a1a3c;
+  --white:#ffffff;
+  --gray:#dce0ea;
+}
+body{margin:0;font-family:Arial;background:var(--white);color:var(--blue);}
+.container{max-width:1000px;margin:auto;padding:20px;}
+.header{background:var(--blue);color:var(--white);}
+.header nav a{color:var(--white);margin-left:16px;text-decoration:none;font-weight:600;}
+.logo{margin:0;}
+.nav-wrap{display:flex;justify-content:space-between;align-items:center;}
+
+.hero{display:flex;align-items:center;gap:30px;margin-top:20px;}
+.hero-banner{flex:1;height:200px;background:var(--gray);border-radius:8px;display:flex;align-items:center;justify-content:center;}
+.hero-text{flex:1;}
+.row{display:flex;gap:10px;margin-top:10px;}
+input,textarea,button{font:inherit;padding:10px;border-radius:6px;border:1px solid var(--gray);}
+button{background:var(--blue);color:var(--white);border:none;cursor:pointer;}
+.greet{background:var(--gray);padding:10px;border-radius:6px;margin-top:10px;}
+
+.services .cards{display:flex;gap:20px;flex-wrap:wrap;}
+.card{flex:1;min-width:200px;background:var(--gray);padding:20px;border-radius:8px;}
+
+.result{margin-top:15px;background:var(--gray);padding:12px;border-radius:6px;}
+
+.footer{text-align:center;margin-top:40px;color:var(--blue);}
